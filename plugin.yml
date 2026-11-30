@@ -1,0 +1,5 @@
+name: DiscUpgrade
+version: 1.0
+main: com.example.discs.DiscUpgradePlugin
+api-version: '1.21'
+description: Throwing discs that upgrade by kills, with one God disc
